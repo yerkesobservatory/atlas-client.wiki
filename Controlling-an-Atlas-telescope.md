@@ -35,7 +35,7 @@ assert telescope.dome_open() == True
 telescope.lock('testuser', 'comment')
 
 # check that the telescope is actually open
-assert telescopee.locked() == True
+assert telescopee.locked() == [True, 'testuser']
 
 # check a bunch of weather stats
 weather = telescope.get_weather()
